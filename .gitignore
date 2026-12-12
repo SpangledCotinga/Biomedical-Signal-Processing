@@ -1,0 +1,23 @@
+# Raw recordings are not part of the repository (see data/README.md)
+data/*
+!data/README.md
+*.acq
+PPG_*.zip
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editors and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# LaTeX build files
+*.aux
+*.log
+*.out
+*.synctex.gz
