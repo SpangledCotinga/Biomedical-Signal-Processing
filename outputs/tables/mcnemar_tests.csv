@@ -1,0 +1,28 @@
+subset,split,comparison,only_first_correct,only_second_correct,p_value
+all windows,leave_one_person_out,EMG vs EMG + PPG,5,10,0.30175781249999994
+all windows,leave_one_person_out,EMG vs EMG + PPG (good beats only),6,9,0.6072387695312499
+all windows,leave_one_person_out,EMG vs EMG + ACC,2,43,5.88897819397971e-11
+all windows,run_1_to_2,EMG vs EMG + PPG,9,9,1.0
+all windows,run_1_to_2,EMG vs EMG + PPG (good beats only),8,4,0.3876953125
+all windows,run_1_to_2,EMG vs EMG + ACC,1,22,5.7220458984375e-06
+all windows,run_2_to_1,EMG vs EMG + PPG,3,11,0.057373046875
+all windows,run_2_to_1,EMG vs EMG + PPG (good beats only),4,9,0.266845703125
+all windows,run_2_to_1,EMG vs EMG + ACC,0,28,7.450580596923828e-09
+flagged windows removed,leave_one_person_out,EMG vs EMG + PPG,5,11,0.210113525390625
+flagged windows removed,leave_one_person_out,EMG vs EMG + PPG (good beats only),4,7,0.548828125
+flagged windows removed,leave_one_person_out,EMG vs EMG + ACC,2,42,1.1266365618212149e-10
+flagged windows removed,run_1_to_2,EMG vs EMG + PPG,9,5,0.4239501953125
+flagged windows removed,run_1_to_2,EMG vs EMG + PPG (good beats only),9,1,0.021484375
+flagged windows removed,run_1_to_2,EMG vs EMG + ACC,1,15,0.000518798828125
+flagged windows removed,run_2_to_1,EMG vs EMG + PPG,5,8,0.5810546875
+flagged windows removed,run_2_to_1,EMG vs EMG + PPG (good beats only),6,7,1.0
+flagged windows removed,run_2_to_1,EMG vs EMG + ACC,0,22,4.76837158203125e-07
+recordings with acceptable PPG,leave_one_person_out,EMG vs EMG + PPG,7,2,0.1796875
+recordings with acceptable PPG,leave_one_person_out,EMG vs EMG + PPG (good beats only),3,1,0.625
+recordings with acceptable PPG,leave_one_person_out,EMG vs EMG + ACC,0,12,0.00048828125
+recordings with acceptable PPG,run_1_to_2,EMG vs EMG + PPG,9,2,0.0654296875
+recordings with acceptable PPG,run_1_to_2,EMG vs EMG + PPG (good beats only),9,2,0.0654296875
+recordings with acceptable PPG,run_1_to_2,EMG vs EMG + ACC,0,12,0.00048828125
+recordings with acceptable PPG,run_2_to_1,EMG vs EMG + PPG,3,5,0.7265625
+recordings with acceptable PPG,run_2_to_1,EMG vs EMG + PPG (good beats only),2,6,0.2890625
+recordings with acceptable PPG,run_2_to_1,EMG vs EMG + ACC,0,19,3.814697265625e-06
